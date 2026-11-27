@@ -2,6 +2,24 @@
   <img src="./assets/hero-banner.svg" alt="Terminal Profile Banner" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://linkedin.com/in/mohammed-adnan-shakeel19">
+  <img src="https://img.shields.io/badge/LinkedIn-09130d?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzEwYjk4MSI+PHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4=" alt="LinkedIn" />
+</a>
+  <a href="https://codeforces.com/profile/adnanshakeel1911">
+    <img src="https://img.shields.io/badge/Codeforces-09130d?style=for-the-badge&logo=codeforces&logoColor=10b981" alt="Codeforces" />
+  </a>
+  <a href="https://leetcode.com/u/mohammed-adnan-shakeel">
+    <img src="https://img.shields.io/badge/LeetCode-09130d?style=for-the-badge&logo=leetcode&logoColor=10b981" alt="LeetCode" />
+  </a>
+  <a href="https://youtube.com/@mohammedadnanshakeel">
+    <img src="https://img.shields.io/badge/YouTube-09130d?style=for-the-badge&logo=youtube&logoColor=10b981" alt="YouTube" />
+  </a>
+  <a href="mailto:adnanshakeel1911@gmail.com">
+    <img src="https://img.shields.io/badge/Email-09130d?style=for-the-badge&logo=gmail&logoColor=10b981" alt="Email" />
+  </a>
+</p>
+
 # Hi there, I'm Mohammed Adnan Shakeel 👋
 
 ### 🚀 Aspiring Software Development Engineer 
@@ -16,7 +34,7 @@ Computer Science Engineer passionate about engineering high-performance backend 
 
 <p align="left">
   <a href="https://mohammed-adnan-shakeel.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-1f4340?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-09130d?style=for-the-badge&logo=About.me&logoColor=10b981" alt="Portfolio" />
   </a>
 </p>
 
@@ -91,7 +109,7 @@ Computer Science Engineer passionate about engineering high-performance backend 
 ## 📈 Activity & Stats
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohammed-adnan-shakeel&theme=tokyonight&hide_border=true" alt="Streak Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohammed-adnan-shakeel&background=09130d&border=152a1e&stroke=152a1e&ring=10b981&fire=34d399&currStreakNum=ecfdf5&sideNums=ecfdf5&currStreakLabel=10b981&sideLabels=52796f&dates=52796f&border_radius=12" alt="Streak Stats" width="48%" />
 </div>
 
 ---
@@ -99,17 +117,20 @@ Computer Science Engineer passionate about engineering high-performance backend 
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/mohammed-adnan-shakeel19" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://linkedin.com/in/mohammed-adnan-shakeel19">
+    <img src="https://img.shields.io/badge/LinkedIn-09130d?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI+PHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4=" alt="LinkedIn" />
   </a>
-  <a href="https://leetcode.com/mohammed-adnan-shakeel" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  <a href="https://codeforces.com/profile/adnanshakeel1911">
+    <img src="https://img.shields.io/badge/Codeforces-09130d?style=for-the-badge&logo=codeforces&logoColor=1F8ACB" alt="Codeforces" />
   </a>
-  <a href="https://youtube.com/@mohammedadnanshakeel" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  <a href="https://leetcode.com/u/mohammed-adnan-shakeel">
+    <img src="https://img.shields.io/badge/LeetCode-09130d?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
+  </a>
+  <a href="https://youtube.com/@mohammedadnanshakeel">
+    <img src="https://img.shields.io/badge/YouTube-09130d?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube" />
   </a>
   <a href="mailto:adnanshakeel1911@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-09130d?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
 </p>
 
