@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/hero-banner.svg" alt="Terminal Profile Banner" width="100%" />
+</p>
+
 # Hi there, I'm Mohammed Adnan Shakeel 👋
 
 ### 🚀 Aspiring Software Development Engineer 
@@ -78,7 +82,8 @@ Computer Science Engineer passionate about engineering high-performance backend 
 
 | Project | Tech Stack | Highlights |
 | :--- | :--- | :--- |
-| **Office Automation & Fee Analytics** | MERN Stack, REST APIs | Built dashboard managing 2,000+ records, automated data workflows, and cut manual tracking effort by 2+ hrs/week. |
+| **AI-Powered Placement Preparation Platform** | MERN Stack, REST APIs | Developing an AI-powered learning platform to help students strengthen their technical understanding through interactive learning, personalized preparation, and placement-focused practice. |
+| **CloudSentinel – Cloud Security Misconfiguration Monitor** | Python, FastAPI, Boto3, React.js, PostgreSQL, Docker | Developed an AWS security monitoring application with rule-based checks to identify publicly accessible S3 buckets, unrestricted EC2 security groups, and overly permissive IAM policies. |
 | **Online Feedback Evaluation System** | Java, Spring Boot, MySQL | Handled 500+ concurrent requests with role-based auth; reduced query latency by 30% via indexing and connection pooling. |
 
 ---
