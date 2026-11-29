@@ -33,7 +33,7 @@ Computer Science Engineer passionate about engineering high-performance backend 
 - 📫 **Contact:** [adnanshakeel1911@gmail.com](mailto:adnanshakeel1911@gmail.com)
 
 <p align="left">
-  <a href="https://mohammed-adnan-shakeel.github.io/" target="_blank">
+  <a href="https://adnanshakeel.dev/" target="_blank">
     <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-09130d?style=for-the-badge&logo=About.me&logoColor=10b981" alt="Portfolio" />
   </a>
 </p>
